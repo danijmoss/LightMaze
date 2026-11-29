@@ -57,7 +57,7 @@ func _on_goal_body_entered(body: Node3D) -> void:
 		
 		result_panel.visible = true
 		result_label.text = "Finished! \n %.2f" % elapsed
-		$HUD/ResultPanel/ButtonRow/YesButton.grab_focus()
+		$HUD/ResultPanel/RetryButton.grab_focus()
 
 
 func update_best_label():
