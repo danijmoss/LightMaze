@@ -124,3 +124,7 @@ func load_best_time():
 	# The last value found in the default
 	if err == OK:
 		best_time = config.get_value(level_id, "best_time", -1.0)
+
+
+func _on_next_level_button_pressed() -> void:
+	print("Next level pressed")
