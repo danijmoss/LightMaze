@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://rhkaggvntu41"]
+
+[ext_resource type="PackedScene" uid="uid://djnpy2n70c6jr" path="res://Scenes/maze.tscn" id="1_k5f4k"]
+[ext_resource type="PackedScene" uid="uid://cih0lpssm1a1v" path="res://Scenes/sparkle.tscn" id="2_6phgx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_75tvu"]
+size = Vector3(3, 2, 1.5)
+
+[node name="Level" type="Node3D" unique_id=1833296400]
+
+[node name="Maze" parent="." unique_id=132864247 instance=ExtResource("1_k5f4k")]
+
+[node name="Goal" type="Area3D" parent="." unique_id=1888069795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 1, 9.5)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Goal" unique_id=2052439406]
+shape = SubResource("BoxShape3D_75tvu")
+
+[node name="Sparkles" type="Node" parent="." unique_id=1199800413]
+
+[node name="Sparkle" parent="Sparkles" unique_id=206970683 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.145, 1, -7.389229)
+
+[node name="Sparkle2" parent="Sparkles" unique_id=1056445138 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.145, 1, -5.1700478)
+
+[node name="Sparkle3" parent="Sparkles" unique_id=998278298 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.145, 1, -5.1700478)
+
+[node name="Sparkle4" parent="Sparkles" unique_id=597870709 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.145, 1, -5.1700478)
+
+[node name="Sparkle5" parent="Sparkles" unique_id=1848931311 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.422564, 1, -8.170048)
+
+[node name="Sparkle6" parent="Sparkles" unique_id=1749625491 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.145, 1, -3.1700478)
+
+[node name="Sparkle8" parent="Sparkles" unique_id=1832784304 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.855, 1, -5.1700478)
+
+[node name="Sparkle9" parent="Sparkles" unique_id=85470338 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.855, 1, -2.1700478)
+
+[node name="Sparkle10" parent="Sparkles" unique_id=1926110709 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1907125, 1, 0.2757349)
+
+[node name="Sparkle11" parent="Sparkles" unique_id=1801598870 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6046677, 1, 2.3130698)
+
+[node name="Sparkle15" parent="Sparkles" unique_id=526695190 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5639186, 1, 4.2849073)
+
+[node name="Sparkle17" parent="Sparkles" unique_id=140779503 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.9583735, 1, 0.1978941)
+
+[node name="Sparkle18" parent="Sparkles" unique_id=2075764607 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.3882422, 1, 3.7608838)
+
+[node name="Sparkle20" parent="Sparkles" unique_id=349324886 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5864406, 1, 8.284907)
+
+[node name="Sparkle21" parent="Sparkles" unique_id=1012737621 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2628007, 1, 4.798422)
+
+[node name="Sparkle22" parent="Sparkles" unique_id=1741470635 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6748185, 1, 7.6227446)
+
+[node name="Sparkle23" parent="Sparkles" unique_id=1592366690 instance=ExtResource("2_6phgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.512652, 1, 7.6227446)

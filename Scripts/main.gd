@@ -32,8 +32,8 @@ func _ready() -> void:
 	$Player.sparkles_collected.connect(_on_sparkles_collected) # count the sparkles collected
 	load_best_time()	# load the best time
 	update_best_label()		# update the best time label
+	$Level/Goal.body_entered.connect(_on_goal_body_entered) # goal signal connection
 	
-
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -125,6 +125,6 @@ func load_best_time():
 	if err == OK:
 		best_time = config.get_value(level_id, "best_time", -1.0)
 
-
+# Load next level button
 func _on_next_level_button_pressed() -> void:
 	print("Next level pressed")
